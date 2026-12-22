@@ -4,6 +4,15 @@ Chest X-ray pneumonia classification with three models (HOG+SVM, VGG16+LogReg,
 VGG16+MLP), followed by two explanation methods (Grad-CAM and RISE) applied to
 the selected model on four test cases (TN / TP / FP / FN).
 
+## Notebook
+
+`XAI_Assignment_3.ipynb` runs the whole pipeline in one Jupyter or Colab session.
+Run the setup cells first: they write `src/config.py` and `src/xai_common.py` to
+disk so the task cells import exactly the modules the scripts use. Then point the
+dataset cell at the archive and run the task cells in order. The scripts below are
+the same code split into separately executable stages; the notebook is generated
+from them by `build_notebook.py`.
+
 ## Run order
 
 Run the scripts in numeric order from the project root. All paths are resolved
