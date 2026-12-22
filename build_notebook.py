@@ -312,7 +312,7 @@ this notebook and is not produced by the cells above."""
     ))
 
     notebook = {
-        "cells": cells,
+        "cells": [dict(cell, id=f"c{index:03d}") for index, cell in enumerate(cells)],
         "metadata": {
             "kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
             "language_info": {"name": "python", "version": "3.11"},
